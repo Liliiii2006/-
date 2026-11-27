@@ -1,0 +1,15 @@
+{
+  "name": "Сетевой тренажёр Cisco",
+  "short_name": "Сети",
+  "description": "Мобильное приложение для подготовки к экзамену по сетевым технологиям",
+  "lang": "ru",
+  "start_url": "./",
+  "orientation": "portrait",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#09111f",
+  "theme_color": "#09111f",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
